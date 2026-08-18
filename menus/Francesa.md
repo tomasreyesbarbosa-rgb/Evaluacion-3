@@ -10,3 +10,6 @@ Reconocida mundialmente por sus técnicas refinadas y salsa de alta calidad.
 ## Bebidas recomendadas
 - Vino burdeos
 - Agua mineral
+
+## Consejos
+Manten la paciencia con la cocción lenta de las salsas.
