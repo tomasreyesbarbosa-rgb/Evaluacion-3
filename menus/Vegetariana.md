@@ -11,3 +11,5 @@ Opciónes nutritivas y coloridas basadas al 100% en vegetales y legumbres
 - Jugos verdes
 - Infusion de aromáticas
 
+## Consejos
+Combina diferentes granos y vegetales para platos balanceados.
