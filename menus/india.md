@@ -3,3 +3,7 @@
 ## Descripción
 Famosa por el uso aromático de especias y currys tradicionales.
 
+## Platos principales 
+- **Chicken tikka Masala**: Pollo en salsa cremosa especiada.
+- **Biryani**: Arroz sasonado con especias.
+
