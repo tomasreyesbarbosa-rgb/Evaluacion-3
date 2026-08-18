@@ -11,4 +11,6 @@ Famosa por el uso aromático de especias y currys tradicionales.
 - Lassi de mango
 - Te Chaí
 
+# Consejos
+Acompáña los platos con pan Naan reciend hecho.
 
