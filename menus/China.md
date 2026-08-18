@@ -11,3 +11,5 @@ Combina el equilibrio de texturas, aromas y sabores contrastantes.
 - Té Jasmine
 - Cerveza 
 
+## Consejos
+Cocina a fuego alto y rápido usando un wok.
