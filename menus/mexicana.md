@@ -2,3 +2,8 @@
 
 ## Descripcion
 Cocína variada y llena de sabor, reconocida como patriomonio cultural.
+
+## Platos Principales
+- **Tacos al Pastor**: Tortilla con carne adobada.
+- **Enchiladas verdes**: Trotillas rellenas con salsa verde.
+ 
