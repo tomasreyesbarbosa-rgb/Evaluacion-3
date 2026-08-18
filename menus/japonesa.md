@@ -7,3 +7,6 @@ Destacada por la frescura de sus ingredientes y su presentacion elegante.
 - **Sushi variados**: Nigiris y makis de pescado fresco.
 - **Ramen**: Sopa de fideos con caldo concentrado.
 
+## Bebidas recomendadas
+- Sake
+- Te verde Matcha 
