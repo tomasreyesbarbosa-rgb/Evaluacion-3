@@ -10,3 +10,6 @@ Cocína variada y llena de sabor, reconocida como patriomonio cultural.
  ## Bebidas Recomendadas
 - Agua de horchata
 - Margaritas
+
+## Consejos 
+- Ajuste el nivel de picante a tu gusto 
